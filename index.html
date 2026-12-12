@@ -4,20 +4,20 @@
 <link rel="icon" href="will.webp">
 <style>
 *{box-sizing:border-box}
-body{margin:0 auto;padding:clamp(60px,17.36vw,125px) 20px 60px;max-width:600px;text-align:center;color:#666;background:white;font:16px "Helvetica Neue",Helvetica,Arial,sans-serif}
-.portrait{width:125px;height:125px;overflow:hidden;border-radius:50%;margin:auto}
+body{margin:0 auto;padding:clamp(48px,14svh,155px) 16px 48px;max-width:732px;text-align:center;color:#666;background:white;font:16px "Helvetica Neue",Helvetica,Arial,sans-serif}
+.portrait{width:clamp(148px,36vw,180px);aspect-ratio:1;overflow:hidden;border-radius:50%;margin:auto}
 .portrait img{display:block;width:148%;margin-left:-24%}
 h1,h2,h3{color:#222}
-h1{font-size:clamp(28px,8.8vw,40px);letter-spacing:-1px;line-height:1.15;margin:29px 0 13px}
-main p{margin:auto;max-width:392px;color:#888;font-size:18.5px;font-weight:300;line-height:1.25;text-wrap:balance}
+h1{font-size:clamp(29px,9.4vw,52px);letter-spacing:-1px;line-height:1.15;margin:29px 0 13px}
+main p{margin:auto;max-width:480px;color:#737373;font-size:clamp(19px,4.5vw,22px);font-weight:300;line-height:1.25;text-wrap:balance}
 nav{margin:25px auto 39px;display:flex;justify-content:center}
-nav a,button{min-width:0;width:40px;height:42px;display:grid;place-items:center;border:none;padding:0;background:none;color:#111;cursor:pointer;transition:color .18s,transform .18s}
-svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav a,button{min-width:0;width:52px;height:48px;display:grid;place-items:center;border:none;padding:0;background:none;color:#111;cursor:pointer;transition:color .18s,transform .18s}
+svg{width:clamp(21px,5vw,24px);height:clamp(21px,5vw,24px);fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 nav a:hover,button:hover{transform:translateY(-2px);color:#6d36a2}
 :focus-visible{outline:2px solid #6d36a2;border-radius:4px}
-footer{border-top:1px solid #ededed;padding-top:40px;position:relative;font-size:13px;font-weight:300;color:#858585;line-height:1.8}
+footer{border-top:1px solid #ededed;padding-top:34px;position:relative;font-size:16px;font-weight:300;color:#858585;line-height:1.8}
 footer:before{content:"";position:absolute;width:7px;height:7px;border:1px solid #ddd;border-radius:50%;background:white;top:-5px;left:calc(50% - 4.5px);box-shadow:0 0 0 6px white}
-footer div{font-size:12px}
+footer div{font-size:15px}
 dialog{text-align:left;width:min(420px,92vw);padding:28px;border:1px solid #eee;border-radius:10px;color:#555;line-height:1.5}
 dialog::backdrop{background:#2225}
 dialog button{float:right;font-size:26px;margin:-5px -12px 0 0}
@@ -46,3 +46,4 @@ document.getElementById('year').textContent=new Date().getFullYear()
 function clock(){document.querySelector('time').textContent=new Date().toLocaleTimeString('es-CL',{timeZone:'America/Santiago',hour:'2-digit',minute:'2-digit'})}clock();setInterval(clock,10000)
 </script>
 </body></html>
+
